@@ -15,5 +15,15 @@ Core vs. Juniper (pros and cons)
 
 # Installing Ansible
 
+Steps to install Ansible
+Prereqs:
+1. Python 2.6 or 2.7
+2. PyPi https://pypi.python.org/pypi
+
+As root user enter 
+
+sudo pip install ansible 
+
+sudo ansible-galaxy install Juniper.junos on the command line. 
 # Simple Playbooks
 
