@@ -18,9 +18,9 @@ The vars_prompt defines certain variables needed to perform the task. Here, we n
 Lastly, we have the tasks. In the example below we only have one task called "Get junos facts." In order to get the host facts, the hostname, username, and password is all passed in and populates the Jinja template. We then save this in the variable junos (the register key word). Then we call junos which holds all of the facts. If successful, all of the facts will be outputted on the screen.
 
 To print the facts of the specific junos device, enter the following line in the command line:
-
+```
 ansible-playbook -i all.inv facts.pb.yaml 
-
+```
 when -i reads the following inventory file (in this case all.inv) that specifies the host information and facts.pb.yaml is the yaml code below.
 ```
 ---
