@@ -23,21 +23,26 @@ Prereqs:
 4. [Netconify](https://github.com/Juniper/py-junos-netconify)
 
 As root user enter 
-
+```
 sudo pip install ansible    
 sudo ansible-galaxy install Juniper.junos 
-  
+ ``` 
 on the command line. 
 
-To confirm that ansible is installed on your machine, enter: ansible --version   
+To confirm that ansible is installed on your machine, enter: 
+```
+ansible --version   
+```
 INCLUDE PICTURE OF OUTPUT
 
-Next, install the Junos modules for Ansible by typing in the command:    
+Next, install the Junos modules for Ansible by typing in the command:  
+```  
 sudo ansible-galaxy install Juniper.junos
-
+```
 Once everything is installed, create a folder where you will save all of your playbooks. You will also want to create an inventory file (file extension is .inv) that defines the hosts and groups, otherwise, Ansible will use the host file in the etc/ansible/ folder. If you are writing your own inventory file, you will execute the playbook using the following command:
-
+```
 ansible-playbook -i inventory_file.inv playbook.yaml
+```
 # Playbooks
 
 1. [junos_get_facts](https://github.com/Juniper/ansible-junos-examples/wiki/junos_get_facts)
