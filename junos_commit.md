@@ -17,9 +17,9 @@ Lastly, we have the tasks. In the example below we only have one task called "co
   
 
 To execute the commit, run the following line:
-
+```
 ansible-playbook -i all.inv commit.yaml
-
+```
 when all.inv is the inventory file and commit.yaml is the playbook. 
 ```
 ---
