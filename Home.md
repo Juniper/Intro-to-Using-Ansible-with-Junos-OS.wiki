@@ -31,9 +31,11 @@ on the command line.
 
 To confirm that ansible is installed on your machine, enter: 
 ```
-ansible --version   
+automation@automation:~$ ansible --version
+ansible 2.1.0.0
+  config file = /etc/ansible/ansible.cfg
+  configured module search path = Default w/o overrides
 ```
-INCLUDE PICTURE OF OUTPUT
 
 Next, install the Junos modules for Ansible by typing in the command:  
 ```  
