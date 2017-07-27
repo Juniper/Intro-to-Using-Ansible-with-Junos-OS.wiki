@@ -3,6 +3,7 @@
 1. [Juniper and Ansible](#juniper-and-ansible)
 2. [Technical Use Cases](#technical-use-cases)
 3. [Installing Ansible](#installing-ansible)
+4. [Junos Ansible Module Keys] (#junos-ansible-module-keys)
 4. [Playbooks](#playbooks)
    1. junos_install_config
    2. junos_get_facts
@@ -45,6 +46,17 @@ Once everything is installed, create a folder where you will save all of your pl
 ```
 ansible-playbook -i inventory_file.inv playbook.yaml
 ```
+
+# Junos Ansible Module Keys
+
+While each playbook task has different parameters, the keys stay consistent for all playbooks. These keys are
+* name - name is optional but is highly recommended as it describes the task we will be executing.
+* hosts - in our host file, we defined a group called junos-all which includes the IP of the Junos device we are using. This is how the playbook knows which device to perform the task on.
+* connection - we state that the connection is local which just means that all the tasks and handlers will be run on the Ansible control host. This is the only connection type Ansible for Junos supports.
+* gather_facts - boolean value that says whether to get the host-specific fact variables from the target host.
+* roles - way to automate include directory statements. So in the example playbooks listed below were including the directory Juniper.junos.
+* vars_prompt - defines certain variables needed to perform the task. Here, we need the username to log into the junos device and password.
+
 # Playbooks
 
 1. [junos_get_facts](https://github.com/Juniper/ansible-junos-examples/wiki/junos_get_facts)
