@@ -33,15 +33,17 @@ on the command line.
 To confirm that ansible is installed on your machine, enter: 
 ```
 automation@automation:~$ ansible --version
-ansible 2.1.0.0
-  config file = /etc/ansible/ansible.cfg
+ansible 2.3.1.0
+  config file = 
   configured module search path = Default w/o overrides
+  python version = 2.7.6 (default, Oct 26 2016, 20:32:47) [GCC 4.8.4]
 ```
-
-Next, install the Junos modules for Ansible by typing in the command:  
 ```  
-sudo ansible-galaxy install Juniper.junos
+automation@automation:~/ansible/gitProj$ ansible-galaxy list
+- Juniper.junos, 1.4.2
 ```
+Make sure there is an output for both commands. If not the playbooks will not work. 
+
 Once everything is installed, create a folder where you will save all of your playbooks. You will also want to create an inventory file (file extension is .inv) that defines the hosts and groups, otherwise, Ansible will use the host file in the etc/ansible/ folder. If you are writing your own inventory file, you will execute the playbook using the following command:
 ```
 ansible-playbook -i inventory_file.inv playbook.yaml
