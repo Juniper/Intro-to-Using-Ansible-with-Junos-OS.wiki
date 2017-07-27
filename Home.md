@@ -3,7 +3,7 @@
 1. [Juniper and Ansible](#juniper-and-ansible)
 2. [Technical Use Cases](#technical-use-cases)
 3. [Installing Ansible](#installing-ansible)
-4. [Junos Ansible Module Keys] (#junos-ansible-module-keys)
+4. [Junos Ansible Module Keys](#junos-ansible-module-keys)
 4. [Playbooks](#playbooks)
    1. junos_install_config
    2. junos_get_facts
