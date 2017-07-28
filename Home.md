@@ -5,8 +5,8 @@
 3. [Installing Ansible](#installing-ansible)
 4. [Junos Ansible Module Keys](#junos-ansible-module-keys)
 4. [Playbooks](#playbooks)
-   1. junos_install_config
-   2. junos_get_facts
+   1. junos_get_facts
+   2. junos_install_config
    3. junos_commit
 
 # Juniper and Ansible
@@ -62,5 +62,5 @@ While each playbook task has different parameters, the keys stay consistent for 
 # Playbooks
 
 1. [junos_get_facts](https://github.com/Juniper/ansible-junos-examples/wiki/junos_get_facts)
-2. [junos_commit](https://github.com/Juniper/ansible-junos-examples/wiki/junos_commit)
-3. [junos_install_config](https://github.com/Juniper/ansible-junos-examples/wiki/junos_install_config)
+2. [junos_install_config](https://github.com/Juniper/ansible-junos-examples/wiki/junos_install_config)
+3. [junos_commit](https://github.com/Juniper/ansible-junos-examples/wiki/junos_commit) 
