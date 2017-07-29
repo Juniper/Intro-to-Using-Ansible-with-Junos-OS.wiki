@@ -10,7 +10,7 @@
    3. junos_commit
 
 # The Junos OS and Ansible
-There are multiple ways for the Junos OS and Ansible to work together.  Ansible includes [core modules](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#junos) as part of the basic installation.  However, we are utilizing the [Juniper provided modules](https://github.com/Juniper/ansible-junos-stdlib) which interface with the Junos OS. These modules are supported by Juniper and work with the our routing, switching, and security platforms starting with release 12.3. 
+There are multiple ways for the Junos OS and Ansible to work together.  Ansible includes [core modules](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#junos) as part of the basic installation.  We decided to utilize the [Juniper provided modules](https://github.com/Juniper/ansible-junos-stdlib) because these modules are supported by Juniper and work with the our routing, switching, and security platforms starting with release 12.3. 
 
 # Technical Use Cases
 
