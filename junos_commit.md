@@ -35,13 +35,13 @@ when all.inv is the inventory file and commit.yaml is the playbook.
 ```
 Output:
 ```
-PLAY [Commit] ******************************************************************
+PLAY [Commit] *******************************************************************************************************
 
-TASK [Confirm the commit] ******************************************************
-changed: [10.164.1.92]
+TASK [Confirm the commit] *******************************************************************************************
+changed: [core1]
 
-PLAY RECAP *********************************************************************
-10.164.1.92                : ok=1    changed=1    unreachable=0    failed=0   
+PLAY RECAP **********************************************************************************************************
+core1                      : ok=1    changed=1    unreachable=0    failed=0      unreachable=0    failed=0   
 ```
 If you connect to your device and execute the command: show system commit on the command line, you should see your commit in the list of commits.
 
