@@ -38,45 +38,58 @@ when -i reads the following inventory file (in this case all.inv) that specifies
 ```
 The output of executing the command above is shown below:
 ```
+PLAY [Get facts] ***************************************************************
+
 TASK [Get junos facts] *********************************************************
-ok: [10.164.1.92]
+ok: [core1]
 
 TASK [Print facts] *************************************************************
-ok: [10.164.1.92] => {
+ok: [core1] => {
     "junos": {
         "changed": false, 
         "facts": {
             "HOME": "/var/home/labadmin", 
             "RE0": {
-                "last_reboot_reason": "Router rebooted after a normal shutdown.", 
-                "model": "RE-MX80-48T", 
+                "last_reboot_reason": "0x1:power cycle/failure ", 
+                "mastership_state": "master", 
+                "model": "RE-S-1800x4", 
                 "status": "OK", 
-                "up_time": "8 days, 10 hours, 42 minutes, 8 seconds"
+                "up_time": "20 days, 1 hour, 17 minutes, 54 seconds"
+            }, 
+            "RE1": {
+                "last_reboot_reason": "0x1:power cycle/failure ", 
+                "mastership_state": "backup", 
+                "model": "RE-S-1800x4", 
+                "status": "OK", 
+                "up_time": "20 days, 1 hour, 18 minutes, 26 seconds"
             }, 
             "domain": "englab.juniper.net", 
-            "fqdn": "eabu-sol-eng-dc-s11.englab.juniper.net", 
-            "has_2RE": false, 
-            "hostname": "eabu-sol-eng-dc-s11", 
+            "fqdn": "R01-mx480-re0.englab.juniper.net", 
+            "has_2RE": true, 
+            "hostname": "R01-mx480-re0", 
             "ifd_style": "CLASSIC", 
-            "model": "MX80-48T", 
+            "master": "RE0", 
+            "model": "MX480", 
             "personality": "MX", 
-            "serialnumber": "F9440", 
+            "serialnumber": "JN11FF501AFB", 
             "switch_style": "BRIDGE_DOMAIN", 
             "vc_capable": false, 
-            "version": "15.1F5-S2.5", 
+            "version": "14.2R6.5", 
+            "version_RE0": "14.2R6.5", 
+            "version_RE1": "14.2R6.5", 
             "version_info": {
                 "build": 5, 
                 "major": [
-                    15, 
-                    1
+                    14, 
+                    2
                 ], 
-                "minor": "5-S2", 
-                "type": "F"
+                "minor": "6", 
+                "type": "R"
             }
         }
     }
 }
 
 PLAY RECAP *********************************************************************
-10.164.1.92                : ok=2    changed=0    unreachable=0    failed=0   
+core1                      : ok=2    changed=0    unreachable=0    failed=0   
 ```
