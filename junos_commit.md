@@ -1,5 +1,6 @@
 # junos_commit
-- video
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/M4qSlrb3-zU/0.jpg)](https://www.youtube.com/watch?v=M4qSlrb3-zU)
 
 This module performs a commit on the Junos device. There are multiple parameters that can be included in this task, however, the only parameter that is required is the host. The optional parameters are comment, confirm, logfile, passwd, port, timeout, and user. 
 
