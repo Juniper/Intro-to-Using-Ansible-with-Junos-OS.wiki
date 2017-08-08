@@ -1,7 +1,7 @@
 # junos_get_facts
 
-|[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/M4qSlrb3-zU/0.jpg)](https://www.youtube.com/watch?v=M4qSlrb3-zU)|
  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KDPTs_9qd8o/0.jpg)](https://www.youtube.com/watch?v=KDPTs_9qd8o)
 
 This module retrieves the specific facts about the Junos device. There are multiple parameters that can be included in this task, however, the only parameter that is required is the host. The optional parameters are console, logfile, passwd, port, savedir, and user.
 
