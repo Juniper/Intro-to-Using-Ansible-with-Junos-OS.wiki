@@ -14,13 +14,6 @@ There are multiple ways for the Junos OS and Ansible to work together.  Ansible 
 
 # Technical Use Cases
 
-Ansible can be used with multiple networking vendors other than Juniper: 
-* Arista
-* Cisco
-* Avi Networks
-* Cumulus
-* Nokia and more
-
 # Installing Ansible
 
 Steps to install Ansible
