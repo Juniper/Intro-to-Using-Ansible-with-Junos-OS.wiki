@@ -8,11 +8,19 @@
    1. junos_get_facts
    2. junos_install_config
    3. junos_commit
+5. [FAQ](#faq)
 
 # The Junos OS and Ansible
-There are multiple ways for the Junos OS and Ansible to work together.  Ansible includes [core modules](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#junos) as part of the basic installation.  We decided to utilize the [Juniper provided modules](https://github.com/Juniper/ansible-junos-stdlib) because these modules are supported by Juniper and work with the our routing, switching, and security platforms starting with release 12.3. 
+There are multiple ways for the Junos OS and Ansible to work together.  Ansible includes [core modules](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#junos) as part of the basic installation.  We decided to utilize the [Juniper provided modules](https://github.com/Juniper/ansible-junos-stdlib) because these modules are supported by Juniper and work with our routing, switching, and security platforms starting with release 12.3. 
 
 # Technical Use Cases
+
+Ansible is very versatile and can be used for many different situations other than network infrastructure. Some examples include:
+
+* Install a configuration on multiple devices
+* Deploy an app or software on multiple devices
+* Security patching on multiple devices
+* Update an app, environment, etc. 
 
 # Installing Ansible
 
@@ -64,3 +72,13 @@ While each playbook task has different parameters, the keys stay consistent for 
 1. [junos_get_facts](https://github.com/Juniper/ansible-junos-examples/wiki/junos_get_facts)
 2. [junos_install_config](https://github.com/Juniper/ansible-junos-examples/wiki/junos_install_config)
 3. [junos_commit](https://github.com/Juniper/ansible-junos-examples/wiki/junos_commit) 
+
+# FAQ
+
+Q: Does Ansible support Python 3.0?
+
+A: Currently, Ansible does not support Python 3.0. To make sure your code will run smoothly make sure to install Python 2.X. For instructions on how to install Python 2.X on your machine click [here](https://wiki.python.org/moin/BeginnersGuide/Download). 
+
+Q: Do I have to write different playbooks for MX and SRX?
+
+A: No. As long as both devices are listed in your host file you include in your playbook, the playbook will work for either one. 
