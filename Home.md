@@ -15,12 +15,15 @@ There are multiple ways for the Junos OS and Ansible to work together.  Ansible 
 
 # Technical Use Cases
 
-Ansible is very versatile and can be used for many different situations other than network infrastructure. Some examples include:
+Ansible can be used by both servers and network equipment. Currently, all 6 hardware platforms within Junos OS can utilize Ansible. 
+
+Ansible is also very versatile and can be used for many different situations other than network infrastructure. Some examples include:
 
 * Install a configuration on multiple devices
 * Deploy an app or software on multiple devices
 * Security patching on multiple devices
 * Update an app, environment, etc. 
+
 
 # Installing Ansible
 
@@ -79,6 +82,6 @@ Q: Does Ansible support Python 3.0?
 
 A: Currently, Ansible does not support Python 3.0. To make sure your code will run smoothly make sure to install Python 2.X. For instructions on how to install Python 2.X on your machine click [here](https://wiki.python.org/moin/BeginnersGuide/Download). 
 
-Q: Do I have to write different playbooks for MX and SRX?
+Q: Do I have to write different playbooks for platforms?
 
-A: No. As long as both devices are listed in your host file you include in your playbook, the playbook will work for either one. 
+A: No. As long as the devices are listed in your host file you include in your playbook, the playbook will work for any JunosOS operating platform. 
