@@ -4,10 +4,10 @@
 2. [Technical Use Cases](#technical-use-cases)
 3. [Installing Ansible](#installing-ansible)
 4. [Junos Ansible Module Keys](#junos-ansible-module-keys)
-4. [Playbooks](#playbooks)
-   1. junos_get_facts
-   2. junos_install_config
-   3. junos_commit
+4. [Ansible and Junos Use Cases](#ansible-and-junos-use-cases)
+   1. [junos_install_config](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config) 
+   2. [junos_get_facts](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_get_facts)
+   3. [junos_commit](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_commit)
 5. [FAQ](#faq)
 
 # Junos OS and Ansible
@@ -57,7 +57,7 @@ Make sure there is an output for both commands. If not the playbooks will not wo
 
 Once everything is installed, create a folder where you will save all of your playbooks. You will also want to create an inventory file (file extension is .inv) that defines the hosts and groups, otherwise, Ansible will use the host file in the etc/ansible/ folder. If you are writing your own inventory file, you will execute the playbook using the following command:
 ```
-ansible-playbook -i inventory_file.inv playbook.yaml
+ansible-playbook -i inventory_file.inv playbook_name.yaml
 ```
 
 # Junos Ansible Module Keys
@@ -70,11 +70,17 @@ While each playbook task has different parameters, the keys stay consistent for 
 * roles - way to automate include directory statements. So in the example playbooks listed below were including the directory Juniper.junos.
 * vars_prompt - defines certain variables needed to perform the task. Here, we need the username to log into the junos device and password.
 
-# Playbooks
+# Ansible and Junos Use Cases
 
-1. [junos_get_facts](https://github.com/Juniper/ansible-junos-examples/wiki/junos_get_facts)
-2. [junos_install_config](https://github.com/Juniper/ansible-junos-examples/wiki/junos_install_config)
-3. [junos_commit](https://github.com/Juniper/ansible-junos-examples/wiki/junos_commit) 
+This page will go over three different use cases.
+
+1. Initial Installation
+    * Pushing a configuration file after zeroising the device.
+      [junos_install_config](https://github.com/Juniper/ansible-junos-examples/wiki/junos_install_config)
+2. Health checks
+    * Getting device facts through ssh. [junos_get_facts](https://github.com/Juniper/ansible-junos-examples/wiki/junos_get_facts)
+3. Provisioning
+    * Pushing one line of config and committing the changes. [junos_commit](https://github.com/Juniper/ansible-junos-examples/wiki/junos_commit) 
 
 # FAQ
 
