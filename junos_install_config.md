@@ -48,7 +48,9 @@ when all.inv is my inventory file and install_conf.yaml is the following playboo
         host: "{{ inventory_hostname }}"
         user: "{{ ADMUSER }}"
         passwd: "{{ ADMPASS }}"
-        file: new.conf
+        mode: "telnet"
+        port: 7006
+        file: config.conf
 ```
 
 The output is shown below:
