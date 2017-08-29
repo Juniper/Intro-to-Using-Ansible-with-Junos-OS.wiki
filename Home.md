@@ -5,9 +5,9 @@
 3. [Installing Ansible](#installing-ansible)
 4. [Junos Ansible Module Keys](#junos-ansible-module-keys)
 4. [Ansible and Junos Use Cases](#ansible-and-junos-use-cases)
-   1. [junos_install_config](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config) 
-   2. [junos_get_facts](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_get_facts)
-   3. [junos_commit](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_commit)
+   1. [Initial Installation](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config) 
+   2. [Health Checks](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_get_facts)
+   3. [Provisioning](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_commit)
 5. [FAQ](#faq)
 
 # Junos OS and Ansible
