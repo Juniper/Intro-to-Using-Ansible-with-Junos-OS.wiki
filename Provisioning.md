@@ -4,7 +4,7 @@
 
 This module performs a commit on the Junos device. There are multiple parameters that can be included in this task, however, the only parameter that is required is the host. The optional parameters are comment, confirm, logfile, passwd, port, timeout, and user. 
 
-In the example below, we have two tasks. The first one adds two lines of set commands to the device's configuration (click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config) to get a more in depth explanation of [junos_install_config]). To see the set commands, click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/newUser.set). 
+In the example below, we have two tasks. The first one adds two lines of set commands to the device's configuration (click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config) to get a more in depth explanation of junos_install_config). To see the set commands, click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/newUser.set). 
 
 The second task utilizes the "junos_commit" command to save the changes to the configuration file. In order to commit, the hostname, username, and password is all passed in and populates the Jinja template. Then the commit is executed and the result is outputted on the screen of whether the commit was successful or not. 
   
@@ -16,7 +16,7 @@ where all.inv is the inventory file and commit.yaml is the playbook.
 ```
 ---
 - name: Commit
-  hosts: junos-all
+  hosts: junos-ssh
   connection: local
   gather_facts: no
   roles:
@@ -29,7 +29,7 @@ where all.inv is the inventory file and commit.yaml is the playbook.
       prompt: password
       private: yes
   tasks:
-    - name: push one set command to config
+    - name: push two set commands to config
       junos_install_config:
         host: "{{ inventory_hostname }}"
         user: "{{ ADMUSER }}"
@@ -48,7 +48,7 @@ Output:
 ```
 PLAY [Commit] *************************************************************************************************************
 
-TASK [push one set command to config] *************************************************************************************
+TASK [push two set commands to config] *************************************************************************************
 changed: [core1]
 
 TASK [Confirm the commit] *************************************************************************************************
