@@ -1,10 +1,12 @@
-# junos_commit
+# Provisioning: junos_commit
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/M4qSlrb3-zU/0.jpg)](https://www.youtube.com/watch?v=M4qSlrb3-zU)
 
 This module performs a commit on the Junos device. There are multiple parameters that can be included in this task, however, the only parameter that is required is the host. The optional parameters are comment, confirm, logfile, passwd, port, timeout, and user. 
 
-In the example below we only have one task called "confirm the commit" which just uses the "junos_commit" command on the junos device. In order to commit, the hostname, username, and password is all passed in and populates the Jinja template. Then the commit is executed and the result is outputted on the screen of whether the commit was successful or not. 
+In the example below we only have two tasks. The first one adds two lines of set commands to the device's configuration (click here to get a more in depth explanation of [junos_install_config](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config)). To see the set commands, click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/newUser.set). 
+
+The second task utilizes the "junos_commit" command to save the changes to the configuration file. In order to commit, the hostname, username, and password is all passed in and populates the Jinja template. Then the commit is executed and the result is outputted on the screen of whether the commit was successful or not. 
   
 To execute the commit, run the following line:
 ```
