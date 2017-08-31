@@ -15,7 +15,7 @@ when -i reads the following inventory file (in this case all.inv) that specifies
 ```
 ---
 - name: Get facts
-  hosts: junos-all
+  hosts: junos-ssh
   connection: local
   gather_facts: no
   roles:
