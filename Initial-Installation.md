@@ -1,10 +1,10 @@
 # Initial Installation: junos_install_config
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/gHFyhr3imIc/0.jpg)](https://www.youtube.com/watch?v=gHFyhr3imIc)
 
-This module loads and commits a new configuration on a Junos device. This module has required and optional parameters that control exactly how the new configuration will be installed. These parameters are: 
+This module loads and commits a new configuration on a Junos device that does not have a configuration installed on it, which is why we connect to the device via console instead of ssh. This module has required and optional parameters that control exactly how the new configuration will be installed. These parameters are: 
 
 **Required**
-* file: the configuration file file path with extensions 
+* file: the configuration file path with extensions 
   * .conf if file is in text format
   * .xml if file is in XML format
   * .set if file is in set format
@@ -30,7 +30,7 @@ when all.inv is my inventory file and install_conf.yaml is the following playboo
 ```
 ---
 - name: install config
-  hosts: junos-all
+  hosts: junos-tel
   connection: local
   gather_facts: no
   roles:
