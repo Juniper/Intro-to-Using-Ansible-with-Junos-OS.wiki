@@ -8,7 +8,7 @@ In the example below, we have two tasks. The first one adds two lines of set com
 
 The second task utilizes the "junos_commit" command to save the changes to the configuration file. In order to commit, the hostname, username, and password is all passed in and populates the Jinja template. Then the commit is executed and the result is outputted on the screen of whether the commit was successful or not. 
   
-To execute the commit, run the following line:
+To execute the playbook, run the following line:
 ```
 ansible-playbook -i all.inv commit.yaml
 ```
