@@ -55,7 +55,7 @@ automation@automation:~/ansible/gitProj$ ansible-galaxy list
 ```
 Make sure there is an output for both commands. If not the playbooks will not work. 
 
-Once everything is installed, create a folder where you will save all of your playbooks. You will also want to create an inventory file (file extension is .inv) that defines the hosts and groups, otherwise, Ansible will use the host file in the etc/ansible/ folder. If you are writing your own inventory file, you will execute the playbook using the following command:
+Once everything is installed, create a folder where you will save all of your playbooks. You will also want to create an [inventory file](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/all.inv) (file extension is .inv) that defines the hosts and groups, otherwise, Ansible will use the host file in the /etc/ansible/ directory. If you are writing your own inventory file, you will execute the playbook using the following command:
 ```
 ansible-playbook -i inventory_file.inv playbook_name.yaml
 ```
@@ -80,7 +80,7 @@ This page will go over three different use cases.
 2. Health checks
     * Getting device facts through ssh. [junos_get_facts](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Health-Checks)
 3. Provisioning
-    * Pushing one line of config and committing the changes. [junos_commit](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Provisioning) 
+    * Pushing two lines to the config and committing the changes. [junos_commit](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Provisioning) 
 
 # FAQ
 
