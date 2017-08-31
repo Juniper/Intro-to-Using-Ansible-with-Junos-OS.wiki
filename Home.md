@@ -76,11 +76,11 @@ This page will go over three different use cases.
 
 1. Initial Installation
     * Pushing a configuration file after zeroising the device.
-      [junos_install_config](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config)
+      [junos_install_config](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Initial-Installation)
 2. Health checks
-    * Getting device facts through ssh. [junos_get_facts](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_get_facts)
+    * Getting device facts through ssh. [junos_get_facts](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Health-Checks)
 3. Provisioning
-    * Pushing one line of config and committing the changes. [junos_commit](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_commit) 
+    * Pushing one line of config and committing the changes. [junos_commit](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Provisioning) 
 
 # FAQ
 
