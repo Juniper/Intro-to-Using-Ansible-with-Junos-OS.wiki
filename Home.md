@@ -70,7 +70,7 @@ While each playbook task has different parameters, the keys stay consistent for 
 * roles - way to automate include directory statements. So in the example playbooks listed below were including the directory Juniper.junos.
 * vars_prompt - defines certain variables needed to perform the task. Here, we need the username to log into the junos device and password.
 
-# Ansible and Junos Use Cases
+# Ansible and Junos OS Use Cases
 
 This page will go over three different use cases.
 
