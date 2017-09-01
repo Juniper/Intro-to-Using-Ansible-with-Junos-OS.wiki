@@ -53,7 +53,7 @@ ansible 2.3.1.0
 automation@automation:~/ansible/gitProj$ ansible-galaxy list
 - Juniper.junos, 1.4.2
 ```
-Make sure there is an output for both commands. If not the playbooks will not work. 
+Make sure there is an output for both commands. If not, the playbooks will not work. 
 
 Once everything is installed, create a folder where you will save all of your playbooks. You will also want to create an [inventory file](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/all.inv) (file extension is .inv) that defines the hosts and groups, otherwise, Ansible will use the host file in the /etc/ansible/ directory. If you are writing your own inventory file, you will execute the playbook using the following command:
 ```
