@@ -88,6 +88,6 @@ Q: Does Ansible support Python 3.0?
 
 A: Currently, Ansible does not support Python 3.0. To make sure your code will run smoothly make sure to install Python 2.X. For instructions on how to install Python 2.X on your machine click [here](https://wiki.python.org/moin/BeginnersGuide/Download). 
 
-Q: Do I have to write different playbooks for platforms?
+Q: Do I have to write different playbooks for different Junos OS hardware platforms?
 
-A: No. As long as the devices are listed in your host file you include in your playbook, the playbook will work for any JunosOS operating platform. 
+A: No. As long as the devices are listed in your host file you include in your playbook, the playbook will work for any Junos OS platform. 
