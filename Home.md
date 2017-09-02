@@ -1,6 +1,6 @@
 
 # Table of Contents
-1. [Juniper and Ansible](#juniper-and-ansible)
+1. [Juniper and Ansible](#junos-os-and-ansible)
 2. [Technical Use Cases](#technical-use-cases)
 3. [Installing Ansible](#installing-ansible)
 4. [Junos Ansible Module Keys](#junos-ansible-module-keys)
