@@ -4,7 +4,7 @@
 2. [Technical Use Cases](#technical-use-cases)
 3. [Installing Ansible](#installing-ansible)
 4. [Junos Ansible Module Keys](#junos-ansible-module-keys)
-4. [Ansible and Junos Use Cases](#ansible-and-junos-use-cases)
+4. [Ansible and Junos Use Cases](#ansible-and-junos-os-use-cases)
    1. [Initial Installation](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Initial-Installation) 
    2. [Health Checks](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Health-Checks)
    3. [Provisioning](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Provisioning)
