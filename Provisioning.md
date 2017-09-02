@@ -29,7 +29,7 @@ where all.inv is the inventory file and commit.yaml is the playbook.
       prompt: password
       private: yes
   tasks:
-    - name: add a new user
+    - name: push two set commands to config
       junos_install_config:
         host: "{{ inventory_hostname }}"
         user: "{{ ADMUSER }}"
@@ -42,6 +42,7 @@ where all.inv is the inventory file and commit.yaml is the playbook.
         host: "{{ inventory_hostname }}"
         user: "{{ ADMUSER }}"
         passwd: "{{ ADMPASS }}"
+        confirm: 5
         comment: "commit confirmed"
 ```
 Output:
