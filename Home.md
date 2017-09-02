@@ -64,11 +64,11 @@ ansible-playbook -i inventory_file.inv playbook_name.yaml
 
 While each playbook task has different parameters, the keys stay consistent for all playbooks. These keys are
 * name - name is optional but is highly recommended as it describes the task we will be executing.
-* hosts - in our host file, we defined a group called junos-all which includes the IP of the Junos device we are using. This is how the playbook knows which device to perform the task on.
+* hosts - in our host file, we defined two groups: junos-tel and junos-ssh. These two groups can define either IP addresses or hostnames of our device. In my [example](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/all.inv) both groups define the hostname of my device. 
 * connection - we state that the connection is local which just means that all the tasks and handlers will be run on the Ansible control host. This is the only connection type Ansible for Junos supports.
 * gather_facts - boolean value that says whether to get the host-specific fact variables from the target host.
 * roles - way to automate include directory statements. So in the example playbooks listed below were including the directory Juniper.junos.
-* vars_prompt - defines certain variables needed to perform the task. Here, we need the username to log into the junos device and password.
+* vars_prompt - is an optional module key that defines certain variables needed to perform the task. Here, we need the username and password to log into the Junos device. Instead of prompting the user to input these variables you can also hardcode it in by changing vars_prompt to just vars. Click [here](http://docs.ansible.com/ansible/latest/playbooks_variables.html#variables-defined-in-a-playbook) for an example.
 
 # Ansible and Junos OS Use Cases
 
