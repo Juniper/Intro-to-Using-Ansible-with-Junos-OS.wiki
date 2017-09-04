@@ -1,3 +1,4 @@
+IMAGE OPTION #1
 
 # Table of Contents
 1. [Juniper and Ansible](#junos-os-and-ansible)
@@ -9,6 +10,8 @@
    2. [Health Checks](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Health-Checks)
    3. [Provisioning](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/Provisioning)
 5. [FAQ](#faq)
+
+IMAGE OPTION #2
 
 # Junos OS and Ansible
 There are multiple ways for the Junos OS and Ansible to work together.  Ansible includes [core modules](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#junos) as part of the basic installation.  We decided to utilize the [Juniper provided modules](https://github.com/Juniper/ansible-junos-stdlib) because these modules are supported by Juniper and work with our routing, switching, and security platforms starting with release 12.3. 
