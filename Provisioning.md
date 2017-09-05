@@ -36,13 +36,13 @@ where all.inv is the inventory file and commit.yaml is the playbook.
         passwd: "{{ ADMPASS }}"
         replace: no
         overwrite: no
+        confirm: 5
         file: newUser.set
     - name: Confirm the commit
       junos_commit:
         host: "{{ inventory_hostname }}"
         user: "{{ ADMUSER }}"
         passwd: "{{ ADMPASS }}"
-        confirm: 5
         comment: "commit confirmed"
 ```
 Output:
