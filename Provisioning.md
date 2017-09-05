@@ -1,7 +1,5 @@
 # Provisioning: junos_commit
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/a-oqF17ssgg/0.jpg)](https://www.youtube.com/watch?v=a-oqF17ssgg)
-
 This module performs a commit on the Junos device. There are multiple parameters that can be included in this task, however, the only parameter that is required is the host. The optional parameters are comment, confirm, logfile, passwd, port, timeout, and user. 
 
 In the example below, we have two tasks. To execute both tasks we connect to the device using the management port. The first one adds two lines of set commands to the device's configuration (click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/wiki/junos_install_config) to get a more in depth explanation of junos_install_config). To see the set commands, click [here](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/library/newUser.set). 
