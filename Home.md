@@ -1,4 +1,4 @@
-IMAGE HERE?
+![ansible image](https://github.com/Juniper/Intro-to-Using-Ansible-with-Junos-OS/blob/master/resources/ansible.png)
 
 # Table of Contents
 1. [Juniper and Ansible](#junos-os-and-ansible)
