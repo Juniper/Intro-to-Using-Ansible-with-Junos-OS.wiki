@@ -1,8 +1,5 @@
 # Health Checks: junos_get_facts
 
- 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KDPTs_9qd8o/0.jpg)](https://www.youtube.com/watch?v=KDPTs_9qd8o)
-
 This module retrieves the specific facts about the Junos device. There are multiple parameters that can be included in this task, however, the only parameter that is required is the host. The optional parameters are console, logfile, passwd, port, savedir, and user.
 
 In the example below we only have one task called "Get junos facts." In order to get the host facts, the hostname, username, and password is all passed in and populates the Jinja template. We then save this in the variable junos (the register key word). Then we call junos which holds all of the facts. If successful, all of the facts will be outputted on the screen.
