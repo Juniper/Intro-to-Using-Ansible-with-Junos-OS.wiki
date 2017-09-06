@@ -1,4 +1,5 @@
 # Initial Installation: junos_install_config
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/xcCdqXrREh0/0.jpg)](https://www.youtube.com/watch?v=xcCdqXrREh0)
 
 This module loads and commits a new configuration on a Junos device that does not have a configuration installed on it, which is why we connect to the device via console instead of ssh. This module has required and optional parameters that control exactly how the new configuration will be installed. These parameters are: 
 
@@ -53,17 +54,27 @@ when all.inv is my inventory file and install_conf.yaml is the following playboo
         mode: "telnet"
         port: "{{ console_port }}"
         file: config.conf
+    - name: Commit changes
+      junos_commit:
+        host: "{{ console_server }}"
+        user: "{{ ADMUSER }}"
+        passwd: "{{ ADMPASS }}"
+        mode: "telnet"
+        port: "{{ console_port }}"
 ```
 
 The output is shown below:
 ```
-PLAY [install config] **********************************************************************************************************************
+PLAY [install config] *********************************************************************************************
 
-TASK [Install configuration on Junos device] ***********************************************************************************************
+TASK [Install configuration on Junos device] **********************************************************************
+ok: [core2]
+
+TASK [Commit changes] *********************************************************************************************
 changed: [core2]
 
-PLAY RECAP *********************************************************************************************************************************
-core2                      : ok=1    changed=1    unreachable=0    failed=0   
+PLAY RECAP ********************************************************************************************************
+core2                      : ok=2    changed=1    unreachable=0    failed=0   
 ```
  
     
