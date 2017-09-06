@@ -92,3 +92,8 @@ A: Currently, Ansible does not support Python 3.0. To make sure your code will r
 Q: Do I have to write different playbooks for different Junos OS hardware platforms?
 
 A: No. As long as the devices are listed in your host file you include in your playbook, the playbook will work for any Junos OS platform. 
+
+Q: What is the difference between core and galaxy modules? 
+
+A: Core modules use NETCONF and/or SSH to connect to the device. Click [here](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#junos) to see all current core modules.
+Galaxy modules connect to the device with PyEz. Click [here](http://junos-ansible-modules.readthedocs.io/en/1.4.2/) to see all current galaxy modules. 
